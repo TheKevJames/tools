@@ -6,7 +6,7 @@ ARG BEANCOUNT_VERSION=3.2.3
 ARG FAVA_VERSION=1.30.16
 
 
-FROM python:3.15.2-alpine AS builder
+FROM python:3.15.3-alpine AS builder
 
 # TODO: pin versions and let renovate update them
 RUN --mount=type=cache,target=/var/cache/apk \
@@ -21,7 +21,7 @@ RUN --mount=type=cache,target=/root/.cache/pip \
         "beancount==${BEANCOUNT_VERSION}"
 
 
-FROM python:3.15.2-alpine
+FROM python:3.15.3-alpine
 
 COPY --from=builder "/tmp/beancount-*.whl" "/tmp/"
 RUN --mount=type=cache,target=/root/.cache/pip \
