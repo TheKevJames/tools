@@ -64,10 +64,10 @@ jobs:
           ref: master
           path: tools
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v10.4.1
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           # renovate: datasource=github-releases depName=astral-sh/uv
-          version: 0.13.12
+          version: 0.13.15
       - working-directory: tools/gha
         env:
           GH_TOKEN: ${{ github.token }}
@@ -105,10 +105,10 @@ jobs:
           ref: master
           path: tools
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v10.4.1
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           # renovate: datasource=github-releases depName=astral-sh/uv
-          version: 0.13.12
+          version: 0.13.15
       - working-directory: tools/gha
         env:
           GH_TOKEN: ${{ secrets.REPO_SETTINGS_TOKEN }}
