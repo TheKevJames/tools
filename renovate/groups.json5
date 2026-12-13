@@ -65,6 +65,7 @@
         {
             "groupName": "n8n",
             "matchDepNames": [
+                "/^docker\\.io/n8nio/n8n$/",
                 "/^docker\\.io/n8nio/runners$/",
                 "/^docker\\.n8n\\.io/n8nio/n8n$/",
             ],
