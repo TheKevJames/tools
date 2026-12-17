@@ -10,7 +10,7 @@ authors = [{ name = "Kevin James", email = "KevinJames@thekev.in" }]
 # BLE scanning uses a vendored, pruned subset of aioblescan (pure-Python, raw
 # HCI socket) at atc1441_exporter/_aioblescan/; it has no runtime dependency.
 dependencies = [
-    "prometheus-client==0.26.0",
+    "prometheus-client==0.27.0",
 ]
 
 [project.urls]
