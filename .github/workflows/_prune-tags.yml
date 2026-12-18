@@ -59,7 +59,7 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
         with:
           # renovate: datasource=github-releases depName=astral-sh/uv
-          version: 0.13.17
+          version: 0.14.0
       - working-directory: gha
         env:
           REGISTRY: ${{ matrix.registry }}
